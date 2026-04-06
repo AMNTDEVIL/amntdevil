@@ -5,7 +5,7 @@
 - 🛠️ **Systems & SIMD:** Writing hand-optimized kernels in **x86_64 SSE** and **ARM NEON** Assembly.
 - 🎥 **Media Engineering:** Expert **FFmpeg** workflows (HLS, SRT injection, segmentation, and high-ratio compression).
 - 🏗️ **Build & Infrastructure:** Managing complex build pipelines using **Gradle (Kotlin DSL/.kts & Groovy)** and **Maven**.
-- ⚙️ **Native Integration:** Compiling high-performance `.so` shared objects for **Flutter/Dart FFI**.
+- ⚙️ **Native Integration:** Compiling high-performance `.so` shared objects for **Flutter/Dart FFI** and **Java JNI/JVI**.
 - ⚡ **Efficiency:** Unlocked GitHub **Quickdraw** 🏆 and **Gitty up!** for rapid, high-quality contributions.
 
 ## 💻 Technical Skillset:
