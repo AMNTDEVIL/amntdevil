@@ -1,5 +1,5 @@
 # Hi 👋, I'm Pratik Maharjan
-### Full-Stack Developer | Systems & Build Engineer | Media Processing 🚀
+### Vibe Coder 🚀
 
 ## 💫 About Me:
 - 🛠️ **Systems & SIMD:** Writing hand-optimized kernels in **x86_64 SSE** and **ARM NEON** Assembly.
