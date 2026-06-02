@@ -1,5 +1,5 @@
 # Hi 👋, I'm Pratik Maharjan
-### Vibe Coder 🚀
+### Mobile App Developer🚀
 
 ## 💫 About Me:
 - 🛠️ **Systems & SIMD:** Writing hand-optimized kernels in **x86_64 SSE** and **ARM NEON** Assembly.
